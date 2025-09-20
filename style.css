@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background-color: #b11b1b;
+  color: rgba(35, 175, 122, 0.589);
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  width: 320px;
+}
+
+.profile-img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin: 10px 0 5px;
+  font-size: 22px;
+}
+
+.location {
+  color: #71b424; /* light green */
+  font-weight: bold;
+  margin: 0;
+}
+
+
+.bio {
+  font-style: italic;
+  font-size: 14px;
+  margin: 15px 0;
+  color: #ecb6b6;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links a {
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.links a:hover {
+  background-color: #644141;
+}
